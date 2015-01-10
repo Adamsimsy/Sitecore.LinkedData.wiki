@@ -14,7 +14,7 @@ You then can make two types of Query. A TripleQuery or a ResultSetQuery.
 ### TripleQuery
 A TripleQuery is used for SPARQL **CONSTRUCT** queries and returns a SparqlQuerySet.
 
-The following code example selects all Players that are linked to a Team:
+The following code example selects all Players that are linked to a Team (context Sitecore item):
 
 `var sparqlQuery = "CONSTRUCT {{ <{0}> ?p2 ?players }} WHERE {{ <{0}> ?p ?o . ?o ?p2 ?players .}}"`
 
