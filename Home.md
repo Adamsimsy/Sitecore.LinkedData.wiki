@@ -1,3 +1,19 @@
-Welcome to the Sitecore.LinkedData wiki!
+Welcome to the documentation for the Sitecore Linked Data module.
 
+**Firstly what is linked data?** Linked Data describes a method of publishing structured data so that it can be interlinked and become more useful through semantic queries. It builds upon standard Web technologies such as HTTP, RDF and URIs, but rather than using them to serve web pages for human readers, it extends them to share information in a way that can be read automatically by computers. This enables data from different sources to be connected and queried
+
+The module replaces the Sitecore link database with a linked data triple store. This takes the item link management and extends it to allow us to:
+
+* Make the semantics of the data managed in Sitecore clearer using URIs
+* Allows interesting queries across different data types 
+
+ The module and triple store provides the following features:
+
+* 
+
+This module began as a personal project to help me understand Linked Data and triple stores. It was inspired by a presentation on the [BBC Linked Data Platform](http://www.infoq.com/presentations/bbc-data-platform-api) and also working with Sitecore customer that has masses of content in Sitecore .
+
+A d
+
+A repo to build (i hope) something useful for Linked Data in Sitecore and to help me better understand Linked Data and Triple Stores
 link to bbc triple blog.
