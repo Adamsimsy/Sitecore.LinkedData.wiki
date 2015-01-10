@@ -9,6 +9,12 @@ To make a query in a Sitecore Layout, Sublayout or controller, you need to get t
 
 `var manager = factory.GetContextWebDatabaseDataManager();`
 
+You then can make two types of Query. A TripleQuery or a ResultSetQuery.
+
+### TripleQuery
+a
+
+
 For more SPARQL examples and documentation see [here](http://www.w3.org/2009/Talks/0615-qbe/).
 
 ## Writing triples
