@@ -21,7 +21,10 @@ The NuGet package installation will install the following files into your soluti
  * Replaces Sitecore list of links in Content Editor with LinkData link list including predicates.
  
 ## 3. Configuring the module
-There is only one file added to your solution which you use to configure the module. This file is '**/App_Start/SitecoreLinkedDataInstaller.cs**'
+There is only one file added to your solution which you use to configure the module. This file is '**/App_Start/SitecoreLinkedDataInstaller.cs**'.
+The following can be configuration is available:
+* Store configuration
+* Link configuration
 
 ## 4. What next..?
 what next? get started by using the code examples and the sample content.
