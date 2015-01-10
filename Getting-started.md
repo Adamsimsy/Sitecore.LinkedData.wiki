@@ -12,5 +12,5 @@ Alternatively you can add the package using 'Manage NuGet Packages...' in your S
 
 The NuGet package installation will install the following files into your solution:
 * /bin/LinkedData.dll
-  * testy
+ * testy
 what next? get started by using the code examples and the sample content.
