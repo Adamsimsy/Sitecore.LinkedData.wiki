@@ -30,6 +30,18 @@ There is also a helper which can be used to convert the triples from `IEnumerabl
 
 `List<SitecoreTriple> sitecoreTriples = triples.ToSitecoreTriples();`
 
+Then in your webform view, you can render this list of triples with the following markup:
+
+`<% foreach (var sitecoreTriple in sitecoreTriples) { %>`
+
+`Subject: <a href="<%= LinkManager.GetItemUrl(sitecoreTriple.SubjectNode.Item) %>"><%= sitecoreTriple.SubjectNode.Item.Name %></a>`
+
+`Predicate: <a href="<%= sitecoreTriple.PredicateNode.ToString() %>"><%= sitecoreTriple.PredicateNode.ToString() %></a>`
+
+`Object: <a href="<%= LinkManager.GetItemUrl(sitecoreTriple.ObjectNode.Item) %>"><%= sitecoreTriple.ObjectNode.Item.Name %></a><br />`
+
+`<% } %>`
+
 ### ResultSetQuery
 
 
