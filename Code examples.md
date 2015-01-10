@@ -12,7 +12,19 @@ To make a query in a Sitecore Layout, Sublayout or controller, you need to get t
 You then can make two types of Query. A TripleQuery or a ResultSetQuery.
 
 ### TripleQuery
-a
+A TripleQuery is used for SPARQL **CONSTRUCT** queries and returns a SparqlQuerySet.
+
+The following code example selects all Players that are linked to a Team:
+
+`var sparqlQuery = "CONSTRUCT {{ <{0}> ?p2 ?players }} WHERE {{ <{0}> ?p ?o . ?o ?p2 ?players .}}"`
+`var formattedQuery = String.Format(sparqlQuery, SitecoreTripleHelper.ItemToUri(Sitecore.Context.Item));`
+`var sqp = new SparqlQueryParser();`
+`var query = sqp.ParseFromString(formattedQuery);`
+`var triples = manager.TripleQuery(query);`
+
+
+### ResultSetQuery
+
 
 
 For more SPARQL examples and documentation see [here](http://www.w3.org/2009/Talks/0615-qbe/).
