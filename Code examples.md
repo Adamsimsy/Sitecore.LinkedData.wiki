@@ -5,8 +5,8 @@ All queries to the [triple store](https://github.com/Adamsimsy/Sitecore.LinkedDa
 
 To make a query in a Sitecore Layout, Sublayout or controller, you need to get the SitecoreLinkDataManager for the current context. This can be done using the following code:
 
-`var factory = DependencyResolver.Instance.Resolve<SitecoreManagerFactory>();
-var manager = factory.GetContextWebDatabaseDataManager();`
+`var factory = DependencyResolver.Instance.Resolve<SitecoreManagerFactory>();`
+`var manager = factory.GetContextWebDatabaseDataManager();`
 
 For more SPARQL examples and documentation see [here](http://www.w3.org/2009/Talks/0615-qbe/).
 
