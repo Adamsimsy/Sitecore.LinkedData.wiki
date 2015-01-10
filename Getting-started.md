@@ -8,7 +8,7 @@ To install Sitecore Linked Data Library, run the following command in the [Packa
 
 Alternatively you can add the package using 'Manage NuGet Packages...' in your Sitecore website application project. 
 
-## 2. Configure the module
+## 2. What's added to your solution
 
 The NuGet package installation will install the following files into your solution:
 * **/bin/LinkedData.dll**
@@ -20,4 +20,5 @@ The NuGet package installation will install the following files into your soluti
 * **/sitecore/shell/Applications/Content Manager/Galleries/Links/Gallery Links.xml**
  * Replaces Sitecore list of links in Content Editor with LinkData link list including predicates.
  
+## Configuring the module
 what next? get started by using the code examples and the sample content.
