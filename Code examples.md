@@ -68,8 +68,8 @@ The following code example selects all Players that are linked to a Team (contex
 
 The to display in a webform literal, use the following code:
 
-`foreach (SparqlResult result in resultSet)`
- `{`
+`                    foreach (SparqlResult result in resultSet)`
+                    `{`
                         `foreach (var variable in result.ToList())`
                         `{`
                             `var sitecoreNode = variable.Value.ToSitecoreNode();`
