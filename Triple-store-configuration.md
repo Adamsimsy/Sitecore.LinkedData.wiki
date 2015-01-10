@@ -2,5 +2,7 @@ Once you have setup the module by following the [Getting started](http://github.
 
 The **InMemoryManager** should only be used for development and testing. In production you would use a Store that is persistent.
 
-## Where to configure
 The triple store (**IQueryableStorage**) used by the module is configured in **/App_Start/SitecoreLinkedDataInstaller.cs** in the method **SetupTripleStore**.
+
+The InMemoryManager is configured with the following code line:
+`container.Register(Component.For<IQueryableStorage>().ImplementedBy<InMemoryManager>().LifestyleSingleton());`
