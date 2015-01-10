@@ -68,7 +68,7 @@ The following code example selects all Players that are linked to a Team (contex
 
 The to display in a webform literal, use the following code:
 
-`                    foreach (SparqlResult result in resultSet)`
+                    `foreach (SparqlResult result in resultSet)`
                     `{`
                         `foreach (var variable in result.ToList())`
                         `{`
@@ -85,6 +85,6 @@ The to display in a webform literal, use the following code:
                                     `variable.Key, variable.Value.ToString());`
                             `}`
                         `}                        `
-                    `} `
+                    `}` 
 
 ## Writing triples
