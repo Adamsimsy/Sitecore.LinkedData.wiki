@@ -12,7 +12,9 @@ Full documentation of configuration options for the Sesame HTTP Connector can b 
 
 1. Edit the configuration in the file '/App_Start/SitecoreLinkedDataInstaller.cs' in the method SetupTripleStore.
 
-2. Comment out or remove the InMemoryManager configuration.
+2. Comment out or remove the InMemoryManager configuration:
+
+`container.Register(Component.For<IQueryableStorage>().ImplementedBy<InMemoryManager>().LifestyleSingleton());`
 
 3. Add the following code snippet:
 
