@@ -16,4 +16,11 @@ Some of these need to be setup locally and queried direct by the API. Others whi
 
 During the development of this module, the [Sesame HTTP Connector](https://bitbucket.org/dotnetrdf/dotnetrdf/wiki/UserGuide/Storage/Sesame) has been used as it is free and easily to setup and run in Apache Tomcat.
 
+To switch out the InMemoryManager, simply replace the line:
+`container.Register(Component.For<IQueryableStorage>().ImplementedBy<InMemoryManager>().LifestyleSingleton());`
+
+With the example for Seasame:
+`container.Register(Component.For<IQueryableStorage>().ImplementedBy<SesameHttpProtocolVersion6Connector>().LifestyleSingleton()
+            .DependsOn(Dependency.OnValue("baseUri", "http://server_name:8080/openrdf-sesame"), Dependency.OnValue("storeID", "repository_name")));`
+
  
