@@ -17,11 +17,18 @@ A TripleQuery is used for SPARQL **CONSTRUCT** queries and returns a SparqlQuery
 The following code example selects all Players that are linked to a Team:
 
 `var sparqlQuery = "CONSTRUCT {{ <{0}> ?p2 ?players }} WHERE {{ <{0}> ?p ?o . ?o ?p2 ?players .}}"`
+
 `var formattedQuery = String.Format(sparqlQuery, SitecoreTripleHelper.ItemToUri(Sitecore.Context.Item));`
+
 `var sqp = new SparqlQueryParser();`
+
 `var query = sqp.ParseFromString(formattedQuery);`
+
 `var triples = manager.TripleQuery(query);`
 
+There is also a helper which can be used to convert the triples from `IEnumerable<Triple>` to `List<SitecoreTriple>`. These SitecoreTriples convert the URIs for Subject and Object to a Sitecore Item:
+
+`List<SitecoreTriple> sitecoreTriples = triples.ToSitecoreTriples();`
 
 ### ResultSetQuery
 
