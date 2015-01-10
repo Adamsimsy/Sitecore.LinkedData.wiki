@@ -90,12 +90,12 @@ Then to display each variable for each selected result in a webform literal, use
 ## Writing triples
 to write a triple you first need to get a SitecoreLinkedDataManager. You can use the following code to get the current context SitecoreLinkedDataMager:
 
-
 `var factory = DependencyResolver.Instance.Resolve<SitecoreManagerFactory>();`
 
 `var manager = factory.GetContextWebDatabaseDataManager();`
 
 Then you can use the following code to create a Triple and write it to the repository:
+
 `var g = new Graph();`
 
 `IUriNode sub = g.CreateUriNode(new Uri("<http://football.com/team/arsenal>"));`
