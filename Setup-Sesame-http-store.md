@@ -5,7 +5,7 @@ During the development of this module, it was tested using the [Sesame HTTP Conn
 The following steps will help you to setup a Sesame HTTP Server and configure the Sitecore Linked Data module to connect to the server.
 
 ## Setup of Sesame HTTP Server
-aa
+The Sesame HTTP server is available from [http://rdf4j.org/](http://rdf4j.org/).
 
 ## configure module to connect to store
 Full documentation of configuration options for the Sesame HTTP Connector can b found [here](https://bitbucket.org/dotnetrdf/dotnetrdf/wiki/UserGuide/Storage/Sesame).
