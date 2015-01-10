@@ -14,4 +14,4 @@ The test content is based on football leagues, teams, players and news.
 
 4. Publish everything.
 
-5. Rebuild all link databases.
+5. Rebuild all link databases. Control panel > Database > Rebuild link databases.
