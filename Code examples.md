@@ -16,7 +16,7 @@ A TripleQuery is used for SPARQL **CONSTRUCT** queries and returns a SparqlQuery
 
 The following code example selects all Players that are linked to a Team (context Sitecore item):
 
-`var sparqlQuery = "CONSTRUCT {{ <{0}> ?p2 ?players }} WHERE {{ <{0}> ?p ?o . ?o ?p2 ?players .}}"`
+`var sparqlQuery = "CONSTRUCT {{ <{0}> ?p ?players }} WHERE {{ <{0}> ?p ?players .}}"`
 
 `var formattedQuery = String.Format(sparqlQuery, SitecoreTripleHelper.ItemToUri(Sitecore.Context.Item));`
 
@@ -41,6 +41,14 @@ Then in your webform view, you can render this list of triples with the followin
 `Object: <a href="<%= LinkManager.GetItemUrl(sitecoreTriple.ObjectNode.Item) %>"><%= sitecoreTriple.ObjectNode.Item.Name %></a><br />`
 
 `<% } %>`
+
+This will then render the following on the Arsenal team page:
+
+`Subject: Arsenal Predicate: http://football.com/team-to-player Object: Theo Walcott`
+
+`Subject: Arsenal Predicate: http://football.com/team-to-player Object: Mezut Ozil`
+
+`Subject: Arsenal Predicate: http://sitecore.net/linkedto Object: News stories to this item`
 
 ### ResultSetQuery
 
