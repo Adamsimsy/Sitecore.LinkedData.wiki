@@ -3,6 +3,11 @@ All code examples are written to work with the [example content](https://github.
 ## Making a Sparql query
 All queries to the [triple store](https://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Triple-store-configuration) are made using [SPARQL](http://en.wikipedia.org/wiki/SPARQL), which is an RDF query language.
 
-For SPARQL examples and documentation see [here](http://www.w3.org/2009/Talks/0615-qbe/).
+To make a query in a Sitecore Layout, Sublayout or controller, you need to get the SitecoreLinkDataManager for the current context. This can be done using the following code:
+
+`var factory = DependencyResolver.Instance.Resolve<SitecoreManagerFactory>();
+var manager = factory.GetContextWebDatabaseDataManager();`
+
+For more SPARQL examples and documentation see [here](http://www.w3.org/2009/Talks/0615-qbe/).
 
 ## Writing triples
