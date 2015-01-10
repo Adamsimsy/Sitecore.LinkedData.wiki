@@ -18,4 +18,4 @@ This module began as a personal project to help me understand Linked Data and tr
 Also by working with a Sitecore customer that has masses of content, in various [Sitecore item buckets](http://sdn.sitecore.net/upload/sitecore7/70/developer%27s_guide_to_item_buckets_and%20search_sc7-a4.pdf) for each data type and with complex relationships between these data types that needed to be expressed visually. With the desire in the future to make their data open.
 
 ##How can you help?
-Feedback on the module would be much appreciated and any feature requests please raise as issues on GitHub.
+Feedback on the module would be much appreciated and any feature requests please raise as issues on GitHub. Cheers, [@adamsimsy](https://twitter.com/adamsimsy).
