@@ -1,7 +1,8 @@
-For Sparql examples and documentation see [here](http://www.w3.org/2009/Talks/0615-qbe/).
+All example code is based on using the [example content](https://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Example-content) package.
 
-Sample codes here.
+## Making a Sparql query
+All queries to the [triple store](https://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Triple-store-configuration) are made using [SPARQL](http://en.wikipedia.org/wiki/SPARQL), which is an RDF query language.
 
-all examples are based on example content package available from...
+For SPARQL examples and documentation see [here](http://www.w3.org/2009/Talks/0615-qbe/).
 
-Link to sparql examples.
+## Writing triples
