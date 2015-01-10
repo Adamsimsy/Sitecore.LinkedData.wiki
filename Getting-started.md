@@ -11,12 +11,13 @@ Alternatively you can add the package using 'Manage NuGet Packages...' in your S
 ## 2. Configure the module
 
 The NuGet package installation will install the following files into your solution:
-* /bin/LinkedData.dll
+* **/bin/LinkedData.dll**
  * The core DLL for the module. 'Sitecore.' prefix removed as some TDS versions won't deploy dlls starting 'sitecore*.dll'.
 * /App_Start/SitecoreLinkedDataInstaller.cs
  * WebActivator Installer that sets up various configurable Sitecore Linked Data components in your IoC controller of choice
 * /App_Config/Include/SitecoreLinkedData.config
  * Replaces Sitecore Link Database with LinkedData Database and also adds Hook for flushing read/writes to LinkData store.
-* a
+* /sitecore/shell/Applications/Content Manager/Galleries/Links/Gallery Links.xml
+ * Replaces Sitecore list of links in Content Editor with LinkData link list including predicates.
  
 what next? get started by using the code examples and the sample content.
