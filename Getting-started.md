@@ -27,5 +27,5 @@ The following configuration is available:
 * [Triple store configuration](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Triple-store-configuration)
 * [Link configuration](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Link-configuration)
 
-## 4. What next..?
+## 4. What next...?
 Why not start by using the [example content](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Example-content), the example configuration in SitecoreLinkedDataInstaller.cs and the [code examples](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Code-examples).
