@@ -12,7 +12,10 @@ The module replaces the [Sitecore Link Database](http://sdn.sitecore.net/Article
 * Allows interesting queries of data in Sitecore. See [Code examples](https://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Code-examples).
 * Enables organisations to create a [Linked open data](http://en.wikipedia.org/wiki/Linked_open_data) dataset, like [DBPedia](http://en.wikipedia.org/wiki/DBpedia), by making their Sparql enabled triple store open. See [Triple store configuration](https://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Triple-store-configuration).
 
-This module began as a personal project to help me understand Linked Data and triple stores. It was inspired by a presentation on the [BBC Linked Data Platform](http://www.infoq.com/presentations/bbc-data-platform-api) and also working with Sitecore customer that has masses of content in Sitecore .
+##What inspired the development of this module?
+This module began as a personal project to help me understand Linked Data and triple stores. It was inspired by a presentation on the [BBC Linked Data Platform](http://www.infoq.com/presentations/bbc-data-platform-api).
+
+Also by working with Sitecore customer that has masses of content, in various [Sitecore item buckets](http://sdn.sitecore.net/upload/sitecore7/70/developer%27s_guide_to_item_buckets_and%20search_sc7-a4.pdf) for each data type and with complex relationships between these data types that needed to be expressed visually.
 
 A d
 
