@@ -90,6 +90,7 @@ Then to display each variable for each selected result in a webform literal, use
 ## Writing triples
 to write a triple you first need to get a SitecoreLinkedDataManager. You can use the following code to get the current context SitecoreLinkedDataMager:
 
+
 `var factory = DependencyResolver.Instance.Resolve<SitecoreManagerFactory>();`
 
 `var manager = factory.GetContextWebDatabaseDataManager();`
