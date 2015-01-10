@@ -66,7 +66,7 @@ The following code example selects all Players that are linked to a Team (contex
 
 `SparqlResultSet resultSet = manager.ResultSetQuery(query);`
 
-The to display in a webform literal, use the following code:
+Then to display each variable for each selected result in a webform literal, use the following code:
 
                     `foreach (SparqlResult result in resultSet)`
                     `{`
