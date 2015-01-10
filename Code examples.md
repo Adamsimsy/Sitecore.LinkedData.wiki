@@ -1,7 +1,9 @@
 All code examples are written to work with the [example content](https://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Example-content) package.
 
 ## Making a Sparql query
-All queries to the [triple store](https://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Triple-store-configuration) are made using [SPARQL](http://en.wikipedia.org/wiki/SPARQL), which is an RDF query language.
+All queries to the [triple store](https://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Triple-store-configuration) are made using [SPARQL](http://en.wikipedia.org/wiki/SPARQL), which is an RDF query language. 
+
+For examples of complex SPARQL queries see [here](http://www.w3.org/2009/Talks/0615-qbe/).
 
 To make a query in a Sitecore Layout, Sublayout or controller, you need to get the SitecoreLinkDataManager for the current context. This can be done using the following code:
 
@@ -12,19 +14,19 @@ To make a query in a Sitecore Layout, Sublayout or controller, you need to get t
 You then can make two types of Query. A TripleQuery or a ResultSetQuery.
 
 ### TripleQuery
-A TripleQuery is used for SPARQL **CONSTRUCT** queries and returns a SparqlQuerySet.
+A TripleQuery is used for SPARQL **CONSTRUCT** queries and returns an IEnumerable<Triple>.
 
 The following code example selects all Players that are linked to a Team (context Sitecore item):
 
-`var sparqlQuery = "CONSTRUCT {{ <{0}> ?p ?players }} WHERE {{ <{0}> ?p ?players .}}"`
+`string sparqlQuery = "CONSTRUCT {{ <{0}> ?p ?players }} WHERE {{ <{0}> ?p ?players .}}"`
 
-`var formattedQuery = String.Format(sparqlQuery, SitecoreTripleHelper.ItemToUri(Sitecore.Context.Item));`
+`string formattedQuery = String.Format(sparqlQuery, SitecoreTripleHelper.ItemToUri(Sitecore.Context.Item));`
 
-`var sqp = new SparqlQueryParser();`
+`SparqlQueryParser sqp = new SparqlQueryParser();`
 
-`var query = sqp.ParseFromString(formattedQuery);`
+`SparqlQuery query = sqp.ParseFromString(formattedQuery);`
 
-`var triples = manager.TripleQuery(query);`
+`IEnumerable<Triple> triples = manager.TripleQuery(query);`
 
 There is also a helper which can be used to convert the triples from `IEnumerable<Triple>` to `List<SitecoreTriple>`. These SitecoreTriples convert the URIs for Subject and Object to a Sitecore Item:
 
@@ -51,9 +53,38 @@ This will then render the following on the Arsenal team page:
 `Subject: Arsenal Predicate: http://sitecore.net/linkedto Object: News stories to this item`
 
 ### ResultSetQuery
+A ResultSetQuery is used for SPARQL **SELECT** queries and returns a SparqlQuerySet.
 
+The following code example selects all Players that are linked to a Team (context Sitecore item):
+`string sparqlQuery = "SELECT ?player WHERE {{ <{0}> ?p ?player .}}"`
 
+`string formattedQuery = String.Format(sparqlQuery, SitecoreTripleHelper.ItemToUri(Sitecore.Context.Item));`
 
-For more SPARQL examples and documentation see [here](http://www.w3.org/2009/Talks/0615-qbe/).
+`SparqlQueryParser sqp = new SparqlQueryParser();`
+
+`SparqlQuery query = sqp.ParseFromString(formattedQuery);`
+
+`SparqlResultSet resultSet = manager.ResultSetQuery(query);`
+
+The to display in a webform literal, use the following code:
+
+                    `foreach (SparqlResult result in resultSet)`
+                    `{`
+                        `foreach (var variable in result.ToList())`
+                        `{`
+                            `var sitecoreNode = variable.Value.ToSitecoreNode();`
+
+                            `if (sitecoreNode != null)`
+                            `{`
+                                `litSparqlQueryResult.Text += string.Format("Key: {0} Value: <a href=\"{1}\">{2}</a><br/>",`
+                                    `variable.Key, LinkManager.GetItemUrl(sitecoreNode.Item), sitecoreNode.Item.Name);`
+                            `}`
+                            `else`
+                            `{`
+                                `litSparqlQueryResult.Text += string.Format("Key: {0} Value: {1}<br/>",`
+                                    `variable.Key, variable.Value.ToString());`
+                            `}`
+                        `}                        `
+                    `} `
 
 ## Writing triples
