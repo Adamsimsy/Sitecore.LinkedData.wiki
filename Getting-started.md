@@ -20,5 +20,8 @@ The NuGet package installation will install the following files into your soluti
 * **/sitecore/shell/Applications/Content Manager/Galleries/Links/Gallery Links.xml**
  * Replaces Sitecore list of links in Content Editor with LinkData link list including predicates.
  
-## Configuring the module
+## 3. Configuring the module
+There is only one file added to your solution which you use to configure the module. This file is '**/App_Start/SitecoreLinkedDataInstaller.cs**'
+
+## 4. What next..?
 what next? get started by using the code examples and the sample content.
