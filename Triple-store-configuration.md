@@ -1,1 +1,3 @@
-Once you have setup the module by following the [Getting started](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Getting-started) guide, your solution by default will be configured to use an In Memory Store (InMemoryManager) as the the triple store (IQueryableStorage).
+Once you have setup the module by following the [Getting started](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Getting-started) guide, your solution by default will be configured to use an In Memory Store (**InMemoryManager**) as the the triple store (**IQueryableStorage**).
+
+The **InMemoryManager** should only be used for development and testing. In production you would use a Store that is persistent.
