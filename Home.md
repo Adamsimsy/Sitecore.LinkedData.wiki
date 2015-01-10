@@ -4,8 +4,9 @@ Welcome to the documentation for the Sitecore Linked Data module.
 
 **What does this module do?** The module replaces the [Sitecore Link Database](http://sdn.sitecore.net/Articles/Administration/Links%20Database.aspx) with a [Linked Data Triple Store](http://en.wikipedia.org/wiki/Triplestore). This takes the item link management and extends it to provide the following features:
 
-* Allow configuration of concepts to make the semantics of data in Sitecore clear. See [Link configuration](https://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Link-configuration).
-* Allows interesting queries of data in Sitecore. See [Code examples](https://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Code-examples)
+* Configuration of concepts to make the semantics of data in Sitecore clear. See [Link configuration](https://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Link-configuration).
+* Allows interesting queries of data in Sitecore. See [Code examples](https://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Code-examples).
+* Enables organisations to create a [Linked open data](http://en.wikipedia.org/wiki/Linked_open_data) dataset, like [DBPedia](http://en.wikipedia.org/wiki/DBpedia), by making their Sparql triple store open. See [Triple store configuration](https://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Triple-store-configuration)
 
  The module and triple store provides the following features:
 
