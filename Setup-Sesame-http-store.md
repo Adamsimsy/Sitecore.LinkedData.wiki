@@ -28,7 +28,7 @@ It runs within a Java Servlet Container that supports Java Servlet API 2.4 and J
 Additional details available from [Sesame website](http://rdf4j.org/sesame/2.7/docs/users.docbook?view#chapter-server-install).
 
 ## Configure module to connect to store
-Full documentation of configuration options for the Sesame HTTP Connector can b found [here](https://bitbucket.org/dotnetrdf/dotnetrdf/wiki/UserGuide/Storage/Sesame).
+Full documentation of configuration options for the Sesame HTTP Connector can be found [here](https://bitbucket.org/dotnetrdf/dotnetrdf/wiki/UserGuide/Storage/Sesame).
 
 1. Edit the configuration in the file '/App_Start/SitecoreLinkedDataInstaller.cs' in the method SetupTripleStore.
 
