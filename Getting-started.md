@@ -1,6 +1,6 @@
 ##1. Install Nuget package
 
-You can easily install the Sitecore Linked Data module into your solution using the [https://www.nuget.org/packages/Sitecore.LinkedData/](Nuget package).
+You can easily install the Sitecore Linked Data module into your solution using the [Nuget package](http://www.nuget.org/packages/Sitecore.LinkedData/).
 
 To install Sitecore Linked Data Library, run the following command in the [Package Manager Console](http://docs.nuget.org/docs/start-here/using-the-package-manager-console):
 
