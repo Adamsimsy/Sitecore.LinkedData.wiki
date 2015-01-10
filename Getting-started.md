@@ -28,4 +28,4 @@ The following can be configuration is available:
 * [Link configuration](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Link-configuration)
 
 ## 4. What next..?
-what next? get started by using the code examples and the sample content.
+Why not start by using the [Example content](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Example-content), the example configuration in SitecoreLinkedDataInstaller.cs and the [code examples](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Code-examples).
