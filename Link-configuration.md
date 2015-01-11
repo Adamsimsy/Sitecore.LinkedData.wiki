@@ -8,6 +8,6 @@ The following code defines the concept or predicate for the link between a **Tea
 
 `container.Register(Component.For<IConceptProvider>().Instance(new SitecoreConceptProvider(concepts)).LifestyleSingleton());`
 
-The ****SubjectTemplateName **** is **Subject** template name to match, **ConceptUri** is the **Predicate** Uri and the **ObjectTemplateName** is the **Object** template name to match.
+The **SubjectTemplateName ** is **Subject** template name to match, **ConceptUri** is the **Predicate** Uri and the **ObjectTemplateName** is the **Object** template name to match.
 
 These concepts are matched when content items are saved or rebuilt in the Link database. If no concept is matched, then the default predicate "http://sitecore.net/linkedto" is used. 
