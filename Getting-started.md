@@ -25,7 +25,7 @@ There is only one file added to your solution which you use to configure the mod
 
 The following configuration is available:
 * [Triple store configuration](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Triple-store-configuration)
-* [Link configuration](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Link-configuration)
+* [Concept configuration](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Link-configuration)
 
 ## 4. What next...?
 Why not start by using the [example content](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Example-content), the example [link configuration](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Link-configuration) in SitecoreLinkedDataInstaller.cs and the [code examples](http://github.com/Adamsimsy/Sitecore.LinkedData/wiki/Code-examples).
