@@ -1,5 +1,7 @@
 Welcome to the documentation for the Sitecore Linked Data module.
 
+The module is available from [NuGet](https://www.nuget.org/packages/Sitecore.LinkedData/) and the Module is on the [Sitecore Marketplace](https://marketplace.sitecore.net/Modules/sitecore_linked_data.aspx).
+
 ## Firstly what is linked data? 
 Linked Data describes a method of publishing structured data so that it can be interlinked and become more useful through semantic queries. It builds upon standard Web technologies such as HTTP, RDF and URIs, but rather than using them to serve web pages for human readers, it extends them to share information in a way that can be read automatically by computers. This enables data from different sources to be connected and queried. Quote from [http://en.wikipedia.org/wiki/Linked_data](http://en.wikipedia.org/wiki/Linked_data).
 
