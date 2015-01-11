@@ -1,1 +1,1 @@
-configuration of predicates
+The semantics for your data are configured using concepts. These concepts are created using multiple (**SitecoreTemplateConcept**)s  that are configured in **/App_Start/SitecoreLinkedDataInstaller.cs** in the method **SetupConcepts**.
